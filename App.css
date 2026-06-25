@@ -1,0 +1,103 @@
+body {
+  margin: 0;
+  font-family: Arial;
+}
+
+/* COMMON OVERLAY */
+.overlay {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  text-align: center;
+  position: relative;
+}
+
+/* DARK LAYER */
+.overlay::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0,0,0,0.55);
+}
+
+/* CONTENT ABOVE */
+.overlay h1,
+.overlay h2,
+.overlay p,
+.overlay button,
+.overlay .box,
+.overlay .grid {
+  position: relative;
+  z-index: 2;
+}
+
+/* GRID */
+.grid {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+/* CARD */
+.card {
+  background: rgba(255,255,255,0.9);
+  color: black;
+  padding: 20px;
+  border-radius: 12px;
+  width: 140px;
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: scale(1.1);
+}
+
+/* BOX */
+.box {
+  background: rgba(255,255,255,0.95);
+  color: black;
+  padding: 15px;
+  border-radius: 12px;
+  width: 300px;
+  margin-top: 15px;
+}
+
+/* INPUT */
+input {
+  display: block;
+  width: 90%;
+  margin: 10px auto;
+  padding: 10px;
+  border-radius: 8px;
+  border: none;
+}
+
+/* BUTTON */
+button {
+  padding: 10px 20px;
+  margin-top: 10px;
+  background: #2e7d32;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #1b5e20;
+}
+
+/* ERROR */
+.error {
+  color: red;
+  font-weight: bold;
+}
+
+/* SUCCESS */
+.success {
+  color: lightgreen;
+  font-weight: bold;
+}
